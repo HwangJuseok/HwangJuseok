@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="290" viewBox="0 0 1000 290">
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;} .mono{font-family:'SF Mono', Consolas, 'D2Coding', Menlo, 'Noto Sans Mono CJK KR', monospace;}</style>
+<style>
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:.9}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes grow{from{width:0}to{width:140px}}
+.g1{animation:pulse 6s ease-in-out infinite} .g2{animation:pulse 7s ease-in-out 1s infinite} .g3{animation:pulse 8s ease-in-out 2s infinite}
+.f1,.f2,.f3,.f4,.line{opacity:0;animation:fade .8s ease-out forwards}
+.f1{animation-delay:.1s} .f2{animation-delay:.3s} .f3{animation-delay:.6s} .f4{animation-delay:.8s}
+.l0{animation-delay:1.00s}.l1{animation-delay:1.25s}.l2{animation-delay:1.50s}.l3{animation-delay:1.75s}.l4{animation-delay:2.00s}.l5{animation-delay:2.25s}
+.cur{animation:blink 1s step-end infinite}
+.bar{animation:grow 1s ease-out .5s both}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0f1c"/><stop offset="1" stop-color="#0f1622"/></linearGradient>
+<linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#7C5CFF"/><stop offset=".5" stop-color="#58A6FF"/><stop offset="1" stop-color="#34D399"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="45"/></filter>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity=".07"/></pattern>
+<clipPath id="clip"><rect width="1000" height="290" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="290" fill="url(#bg)"/>
+<circle class="g1" cx="140" cy="30" r="150" fill="#7C5CFF" opacity=".6" filter="url(#blur)"/>
+<circle class="g2" cx="560" cy="300" r="140" fill="#58A6FF" opacity=".45" filter="url(#blur)"/>
+<circle class="g3" cx="960" cy="40" r="150" fill="#34D399" opacity=".4" filter="url(#blur)"/>
+<rect width="1000" height="290" fill="url(#dots)"/>
+<rect width="1000" height="290" rx="22" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
+</g>
+<text class="f1" x="60" y="86" font-size="13" font-weight="700" letter-spacing="3.5" fill="#34D399">iOS · FULL-STACK · AI DEVELOPER</text>
+<text class="f2" x="58" y="150" font-size="60" font-weight="800" fill="#ffffff" letter-spacing="-1">Hwang Juseok</text>
+<rect class="bar" x="60" y="170" height="5" rx="2.5" width="140" fill="url(#acc)"/>
+<text class="f3" x="60" y="216" font-size="22" font-weight="700" fill="#e6edf3">반복되는 불편을 코드로 해결합니다</text>
+<text class="f4" x="60" y="246" font-size="16" fill="#8b949e">황주석 · 기획부터 배포, 검증까지 끝까지 만드는 개발자</text>
+<g>
+<rect x="600" y="52" width="350" height="196" rx="14" fill="#0d1117" fill-opacity=".85" stroke="#ffffff" stroke-opacity=".1"/>
+<circle cx="622" cy="74" r="5" fill="#ff5f57"/><circle cx="640" cy="74" r="5" fill="#febc2e"/><circle cx="658" cy="74" r="5" fill="#28c840"/>
+<text class="mono" x="930" y="78" font-size="11" fill="#8b949e" text-anchor="end">about.ts</text>
+<text class="mono line l0" x="628" y="108" font-size="15" fill="#c9d1d9"><tspan fill="#ff7b72">const</tspan> <tspan fill="#d2a8ff">juseok</tspan> = {</text><text class="mono line l1" x="650" y="132" font-size="15" fill="#c9d1d9">builds: [<tspan fill="#a5d6ff">"iOS"</tspan>, <tspan fill="#a5d6ff">"Web"</tspan>, <tspan fill="#a5d6ff">"AI"</tspan>],</text><text class="mono line l2" x="650" y="156" font-size="15" fill="#c9d1d9">loves: <tspan fill="#a5d6ff">"자동화"</tspan>,</text><text class="mono line l3" x="650" y="180" font-size="15" fill="#c9d1d9">tests: <tspan fill="#79c0ff">true</tspan>,</text><text class="mono line l4" x="650" y="204" font-size="15" fill="#c9d1d9">ships: <tspan fill="#79c0ff">true</tspan></text><text class="mono line l5" x="628" y="228" font-size="15" fill="#c9d1d9">};</text>
+<rect class="cur" x="660" y="219" width="9" height="17" fill="#58A6FF"/>
+</g>
+</svg>

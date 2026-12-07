@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="246" viewBox="0 0 1000 246"><style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Noto Sans CJK KR', sans-serif;} .mono{font-family:'SF Mono', Consolas, 'D2Coding', Menlo, 'Noto Sans Mono CJK KR', monospace;}</style><defs><linearGradient id="t0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F05138"/><stop offset="1" stop-color="#FF9F43"/></linearGradient><linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#7C5CFF"/></linearGradient><linearGradient id="t2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#D97757"/><stop offset="1" stop-color="#F4B183"/></linearGradient><linearGradient id="t3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34D399"/><stop offset="1" stop-color="#2DD4BF"/></linearGradient></defs><g transform="translate(0,0)">
+<rect x=".5" y=".5" width="489" height="115" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="24" width="56" height="56" rx="14" fill="url(#t0)"/>
+<text x="52" y="58" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">iOS</text>
+<text x="100" y="44" font-size="19" font-weight="700" fill="#e6edf3">iOS App</text>
+<text x="100" y="67" font-size="13" font-weight="600" fill="#F05138">SwiftUI · SwiftData · WidgetKit</text>
+<text x="100" y="93" font-size="14" fill="#8b949e">외부 라이브러리 없이 실사용 앱을 만들고 배포합니다</text>
+</g><g transform="translate(510,0)">
+<rect x=".5" y=".5" width="489" height="115" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="24" width="56" height="56" rx="14" fill="url(#t1)"/>
+<text x="52" y="58" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">WEB</text>
+<text x="100" y="44" font-size="19" font-weight="700" fill="#e6edf3">Full-stack Web</text>
+<text x="100" y="67" font-size="13" font-weight="600" fill="#58A6FF">React · Next.js · FastAPI · Spring</text>
+<text x="100" y="93" font-size="14" fill="#8b949e">기획부터 서버, Vercel 배포까지 혼자 완성합니다</text>
+</g><g transform="translate(0,130)">
+<rect x=".5" y=".5" width="489" height="115" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="24" width="56" height="56" rx="14" fill="url(#t2)"/>
+<text x="52" y="58" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">AI</text>
+<text x="100" y="44" font-size="19" font-weight="700" fill="#e6edf3">AI Integration</text>
+<text x="100" y="67" font-size="13" font-weight="600" fill="#D97757">Claude · Gemini · MCP</text>
+<text x="100" y="93" font-size="14" fill="#8b949e">자연어·사진을 데이터로, 실패해도 멈추지 않게</text>
+</g><g transform="translate(510,130)">
+<rect x=".5" y=".5" width="489" height="115" rx="16" fill="#161b22" stroke="#30363d"/>
+<rect x="24" y="24" width="56" height="56" rx="14" fill="url(#t3)"/>
+<text x="52" y="58" font-size="17" font-weight="800" fill="#ffffff" text-anchor="middle">QA</text>
+<text x="100" y="44" font-size="19" font-weight="700" fill="#e6edf3">Verification</text>
+<text x="100" y="67" font-size="13" font-weight="600" fill="#34D399">Vitest · Playwright · CI</text>
+<text x="100" y="93" font-size="14" fill="#8b949e">"돌아간다"가 아니라 "맞다"를 확인합니다</text>
+</g></svg>
