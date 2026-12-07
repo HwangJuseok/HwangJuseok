@@ -6,7 +6,7 @@
 <rect x="26" y="24" width="52" height="52" rx="14" fill="url(#ga)"/>
 <text x="52" y="56" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">SH</text>
 <text x="96" y="41" font-size="18" font-weight="800" fill="#ffffff">Shop</text>
-<text x="96" y="66" font-size="14" fill="#8b949e">JPA·QueryDSL 기반 이커머스 웹 서비스</text>
-<rect x="96.0" y="80" width="46.9" height="22" rx="11" fill="#6DB33F" fill-opacity=".12" stroke="#6DB33F" stroke-opacity=".45"/><text x="106.0" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Java</text><rect x="148.9" y="80" width="90.4" height="22" rx="11" fill="#6DB33F" fill-opacity=".12" stroke="#6DB33F" stroke-opacity=".45"/><text x="158.9" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Spring Boot</text><rect x="245.3" y="80" width="116.1" height="22" rx="11" fill="#6DB33F" fill-opacity=".12" stroke="#6DB33F" stroke-opacity=".45"/><text x="255.3" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Spring Security</text>
+<text x="96" y="66" font-size="14" fill="#8b949e">장바구니·주문·취소와 재고 차감까지 구현한 쇼핑몰</text>
+<rect x="96.0" y="80" width="90.4" height="22" rx="11" fill="#6DB33F" fill-opacity=".12" stroke="#6DB33F" stroke-opacity=".45"/><text x="106.0" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Spring Boot</text><rect x="192.4" y="80" width="109.9" height="22" rx="11" fill="#6DB33F" fill-opacity=".12" stroke="#6DB33F" stroke-opacity=".45"/><text x="202.4" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">JPA · QueryDSL</text><rect x="308.3" y="80" width="116.1" height="22" rx="11" fill="#6DB33F" fill-opacity=".12" stroke="#6DB33F" stroke-opacity=".45"/><text x="318.3" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Spring Security</text>
 <text x="466" y="41" font-size="16" fill="#8b949e" text-anchor="end">↗</text>
 </svg>

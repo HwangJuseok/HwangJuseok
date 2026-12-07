@@ -6,7 +6,7 @@
 <rect x="26" y="24" width="52" height="52" rx="14" fill="url(#ga)"/>
 <text x="52" y="56" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">PW</text>
 <text x="96" y="41" font-size="18" font-weight="800" fill="#ffffff">Pixel Watch</text>
-<text x="96" y="66" font-size="14" fill="#8b949e">픽셀 비교로 수강신청 빈자리를 감지</text>
-<rect x="96.0" y="80" width="59.8" height="22" rx="11" fill="#5C3EE8" fill-opacity=".12" stroke="#5C3EE8" stroke-opacity=".45"/><text x="106.0" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Python</text><rect x="161.8" y="80" width="62.1" height="22" rx="11" fill="#5C3EE8" fill-opacity=".12" stroke="#5C3EE8" stroke-opacity=".45"/><text x="171.8" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">OpenCV</text>
+<text x="96" y="66" font-size="14" fill="#8b949e">OpenCV 템플릿 매칭으로 수강신청 빈자리 감지</text>
+<rect x="96.0" y="80" width="59.8" height="22" rx="11" fill="#5C3EE8" fill-opacity=".12" stroke="#5C3EE8" stroke-opacity=".45"/><text x="106.0" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Python</text><rect x="161.8" y="80" width="62.1" height="22" rx="11" fill="#5C3EE8" fill-opacity=".12" stroke="#5C3EE8" stroke-opacity=".45"/><text x="171.8" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">OpenCV</text><rect x="229.9" y="80" width="66.2" height="22" rx="11" fill="#5C3EE8" fill-opacity=".12" stroke="#5C3EE8" stroke-opacity=".45"/><text x="239.9" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Tkinter</text>
 <text x="466" y="41" font-size="16" fill="#8b949e" text-anchor="end">↗</text>
 </svg>

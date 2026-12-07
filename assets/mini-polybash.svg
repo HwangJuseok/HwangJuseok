@@ -6,7 +6,7 @@
 <rect x="26" y="24" width="52" height="52" rx="14" fill="url(#ga)"/>
 <text x="52" y="56" font-size="17" font-weight="800" fill="#fff" text-anchor="middle">PB</text>
 <text x="96" y="41" font-size="18" font-weight="800" fill="#ffffff">Poly Bash</text>
-<text x="96" y="66" font-size="14" fill="#8b949e">Rigidbody 물리 기반 3인칭 캐릭터 컨트롤러</text>
-<rect x="96.0" y="80" width="53.4" height="22" rx="11" fill="#94A3B8" fill-opacity=".12" stroke="#94A3B8" stroke-opacity=".45"/><text x="106.0" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Unity</text><rect x="155.3" y="80" width="34.0" height="22" rx="11" fill="#94A3B8" fill-opacity=".12" stroke="#94A3B8" stroke-opacity=".45"/><text x="165.3" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">C#</text>
+<text x="96" y="66" font-size="14" fill="#8b949e">Rigidbody 물리 기반 3인칭 이동·카메라 추적</text>
+<rect x="96.0" y="80" width="53.4" height="22" rx="11" fill="#94A3B8" fill-opacity=".12" stroke="#94A3B8" stroke-opacity=".45"/><text x="106.0" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Unity</text><rect x="155.3" y="80" width="34.0" height="22" rx="11" fill="#94A3B8" fill-opacity=".12" stroke="#94A3B8" stroke-opacity=".45"/><text x="165.3" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">C#</text><rect x="195.4" y="80" width="79.1" height="22" rx="11" fill="#94A3B8" fill-opacity=".12" stroke="#94A3B8" stroke-opacity=".45"/><text x="205.4" y="95" font-size="11.5" font-weight="600" fill="#e6edf3">Rigidbody</text>
 <text x="466" y="41" font-size="16" fill="#8b949e" text-anchor="end">↗</text>
 </svg>
