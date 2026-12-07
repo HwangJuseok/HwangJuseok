@@ -29,11 +29,11 @@
 </p>
 <p align="center">
   <a href="https://github.com/HwangJuseok/Plan-AI"><img src="./assets/card-planai.svg" width="49%" alt="Plan-AI — Gemini 기반 AI 여행 일정 생성 서비스" /></a>
-  <img src="./assets/card-cgv.svg" width="49%" alt="CGV Watcher — CGV 특별관 예매 오픈 텔레그램 알림" />
+  <a href="https://github.com/HwangJuseok/cgv_watcher"><img src="./assets/card-cgv.svg" width="49%" alt="CGV Watcher — CGV 특별관 예매 오픈 텔레그램 알림" /></a>
 </p>
 
 <p align="center">
-  <sub>카드를 누르면 저장소로 이동합니다 (CGV Watcher는 비공개 저장소) · 바로 써 보기 ↓</sub><br /><br />
+  <sub>카드를 누르면 저장소로 이동합니다 · 바로 써 보기 ↓</sub><br /><br />
   <a href="https://opmate.vercel.app"><img src="https://img.shields.io/badge/올팍메이트-Live_Demo-7C5CFF?style=for-the-badge&labelColor=161b22" /></a>
   <a href="https://mnck.vercel.app/?demo=1"><img src="https://img.shields.io/badge/MoneyCheck-Live_Demo-34D399?style=for-the-badge&labelColor=161b22" /></a>
   <a href="https://aiplanai.vercel.app/"><img src="https://img.shields.io/badge/Plan--AI-Live_Demo-58A6FF?style=for-the-badge&labelColor=161b22" /></a>
